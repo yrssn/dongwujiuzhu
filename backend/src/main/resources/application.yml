@@ -1,0 +1,17 @@
+server:
+  port: 8080
+spring:
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:demo}
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  sql:
+    init:
+      mode: always
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+rescue:
+  seed: ${RESCUE_SEED:false}

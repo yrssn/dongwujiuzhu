@@ -1,0 +1,26 @@
+{
+  "name": "守护动物救助",
+  "appid": "__UNI__RESCUE01",
+  "description": "流浪动物救助上报与志愿者调度",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "守护动物救助",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "permission": {
+      "scope.userLocation": {
+        "desc": "获取救助现场位置"
+      }
+    },
+    "requiredPrivateInfos": ["getLocation", "chooseLocation"]
+  }
+}

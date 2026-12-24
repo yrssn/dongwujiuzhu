@@ -1,0 +1,46 @@
+# Dependencies and build output
+node_modules/
+dist/
+target/
+unpackage/
+
+# Local databases, uploaded files and encrypted integration credentials
+data/
+uploads/
+*.db
+*.mv.db
+*.trace.db
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Environment settings (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Runtime, browser state, test artifacts
+.runtime/
+.playwright-cli/
+output/
+playwright-report/
+test-results/
+*.log
+tests/results.json
+tests/*.png
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
