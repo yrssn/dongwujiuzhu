@@ -1,5 +1,7 @@
-package cn.rescue;
+package cn.rescue.service;
 
+import cn.rescue.dao.*;
+import cn.rescue.model.*;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper;
 import java.time.LocalDateTime;

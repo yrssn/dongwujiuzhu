@@ -1,4 +1,4 @@
-package cn.rescue;
+package cn.rescue.model;
 
 import com.baomidou.mybatisplus.annotation.*;
 

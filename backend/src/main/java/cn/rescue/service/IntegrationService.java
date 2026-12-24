@@ -1,7 +1,9 @@
-package cn.rescue;
+package cn.rescue.service;
 
-import static cn.rescue.RescueService.*;
+import static cn.rescue.service.RescueService.*;
 
+import cn.rescue.dao.IntegrationConfigMapper;
+import cn.rescue.model.IntegrationConfig;
 import com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;

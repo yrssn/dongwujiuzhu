@@ -1,4 +1,4 @@
-package cn.rescue;
+package cn.rescue.controller;
 
 import java.util.Map;
 import org.springframework.http.ResponseEntity;

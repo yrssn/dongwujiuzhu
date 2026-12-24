@@ -2,6 +2,8 @@ package cn.rescue;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import cn.rescue.dao.IntegrationConfigMapper;
+import cn.rescue.service.IntegrationService;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

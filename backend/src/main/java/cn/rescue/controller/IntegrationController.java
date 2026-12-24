@@ -1,5 +1,7 @@
-package cn.rescue;
+package cn.rescue.controller;
 
+import cn.rescue.service.IntegrationService;
+import cn.rescue.service.RescueService;
 import java.util.Map;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.*;
